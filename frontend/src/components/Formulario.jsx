@@ -47,7 +47,7 @@ function Formulario({
         <input
           type="number"
           placeholder="Ano"
-          min="1900"
+          min="0"
           max="2026"
           value={ano}
           onChange={(e) => setAno(e.target.value)}
