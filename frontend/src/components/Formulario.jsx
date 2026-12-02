@@ -15,7 +15,7 @@ function Formulario({
 
       <h2>Cadastrar álbum</h2>
 
-      <form onSubmit={cadastrar}>
+      <form onSubmit={cadastrar} noValidate>
 
         <input
           type="text"
@@ -47,7 +47,7 @@ function Formulario({
         <input
           type="number"
           placeholder="Ano"
-          min="0"
+          min="1900"
           max="2026"
           value={ano}
           onChange={(e) => setAno(e.target.value)}

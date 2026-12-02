@@ -82,7 +82,7 @@ function App() {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          nome,
+          titulo: nome,
           artista,
           avaliacao: Number(avaliacao),
           ano: Number(ano)

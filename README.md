@@ -26,7 +26,9 @@ Coleção de álbuns musicais.
 
 ## Banco de dados
 
-O backend está configurado para utilizar o SQLite local padrão do Django. Não é necessário instalar ou configurar um banco de dados externo. O arquivo `db.sqlite3` será criado localmente quando as migrações forem executadas.
+O backend usa o **SQLite**, um banco de dados relacional que já vem com o Django. Não precisa instalar nada: os dados ficam no arquivo `db.sqlite3`, e a configuração está no bloco `DATABASES` do `config/settings.py`.
+
+O model `Album` vira a tabela `albuns_album`, com as colunas `id`, `titulo`, `artista`, `ano` e `avaliacao`. As tabelas são criadas pelo comando `python manage.py migrate`.
 
 ## Estrutura do projeto
 

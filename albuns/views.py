@@ -18,6 +18,8 @@ def api_albuns(request):
         except (ValueError, KeyError, TypeError):
             return JsonResponse({"erro": "Preencha todos os campos corretamente."}, status=400)
 
+        if not str(titulo).strip() or not str(artista).strip():
+            return JsonResponse({"erro": "Preencha o título e o artista."}, status=400)
         if avaliacao < 0 or avaliacao > 10:
             return JsonResponse({"erro": "A avaliação deve ficar entre 0 e 10."}, status=400)
         if ano < 1900 or ano > 2026:

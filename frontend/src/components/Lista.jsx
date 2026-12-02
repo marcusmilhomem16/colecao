@@ -1,7 +1,7 @@
 function Lista({ colecao, busca, setBusca }) {
 
   const filtrados = colecao.filter((album) =>
-    String(album.nome || "")
+    String(album.titulo || "")
       .toLowerCase()
       .includes(busca.toLowerCase())
   );
@@ -28,7 +28,7 @@ function Lista({ colecao, busca, setBusca }) {
 
           <div className="album" key={album.id}>
 
-            <h3>{album.nome}</h3>
+            <h3>{album.titulo}</h3>
 
             <p>Artista: {album.artista}</p>
 
